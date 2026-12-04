@@ -1,6 +1,6 @@
 {
   "name": "@haxtheweb/merlin-schema",
-  "version": "26.11.0",
+  "version": "26.12.0",
   "description": "JSON Schemas and a validator (JSON + static JS scan) for Merlin / super-daemon options and programs",
   "keywords": [
     "hax",
