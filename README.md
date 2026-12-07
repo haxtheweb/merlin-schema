@@ -1,5 +1,10 @@
 # Merlin Schema
 
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![validate](https://github.com/haxtheweb/merlin-schema/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/haxtheweb/merlin-schema/actions/workflows/validate.yml?query=branch%3Amain)
+[![Published on npm](https://img.shields.io/npm/v/@haxtheweb/merlin-schema?style=flat)](https://www.npmjs.com/package/@haxtheweb/merlin-schema)
+[![License](https://img.shields.io/github/license/haxtheweb/merlin-schema)](https://github.com/haxtheweb/merlin-schema/blob/main/LICENSE)
+
 📖 **[Browse the rendered docs](https://haxtheweb.github.io/merlin-schema/)**
 
 > Authoritative documentation for the **Merlin** command-palette / voice-assistant schema used across the HAX ecosystem.
